@@ -9,6 +9,15 @@ The product, **IBM Northstar Resilience**, is fictional. So are the people and t
 | **Draft** | `/` | Has planted compliance problems for AskIBM to find |
 | **Revised** | `/v2/` | The same page with every problem fixed |
 
+## Where it's published
+
+| Copy | Draft | Revised | Access |
+|---|---|---|---|
+| Public (github.com) | https://bartoszhora.github.io/askibm-compliance-demo/ | https://bartoszhora.github.io/askibm-compliance-demo/v2/ | Anyone with the link |
+| Internal (github.ibm.com) | https://pages.github.ibm.com/Bartosz-Hora/askibm-compliance-demo/ | https://pages.github.ibm.com/Bartosz-Hora/askibm-compliance-demo/v2/ | w3id login |
+
+Use the public copy with AskIBM, as it may not be able to get past the w3id login. Push changes to both remotes: `git push origin main` (github.ibm.com) and `git push public main` (github.com).
+
 Both pages are generated from one template, so they stay in step: edit `build.js`, then run `node build.js`.
 
 ## Demo script (about 2 minutes)
